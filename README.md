@@ -1,5 +1,7 @@
 # ml-from-scratch
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 Machine learning models written with NumPy and PyTorch.
 
 **`models/`** (plain NumPy, no scikit-learn)
